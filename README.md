@@ -1,7 +1,7 @@
 ## Hi there 👋
-
+world
 <!--
-**roseranjen-jpg/roseranjen-jpg** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**roseranjen-jpg/roseranjen-jpg** is a repository because its `README.md` (this file) appears on your GitHub profile.
 
 Here are some ideas to get you started:
 
